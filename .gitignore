@@ -1,0 +1,27 @@
+# Клиентские материалы и персональные данные
+client-work/
+customer-data/
+private-cases/
+orders/
+
+# Генерации и экспорты
+generated/
+renders/
+exports/
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.heic
+*.avif
+*.gif
+*.mp4
+*.mov
+*.m4v
+*.wav
+*.mp3
+
+# Локальные настройки и системные файлы
+.env
+.DS_Store
+Thumbs.db
